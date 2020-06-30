@@ -1,4 +1,3 @@
-# UX design and CSS
 #### A Lecture by Sanne 't Hoofd - February 19th
 
 ## About Sanne 't Hoofd
