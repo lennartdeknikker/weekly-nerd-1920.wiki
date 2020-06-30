@@ -1,4 +1,3 @@
-# Modernism in Graphic Design
 #### A lecture by Hidde de Vries - Accessibility and CSS expert at W3C - February 13th
 
 ## About Hidde De Vries
